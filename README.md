@@ -4,6 +4,14 @@
 
 DSH 原生只有「归档」：它仅把会话 ID 写入 `~/.dsh/storages/workspace.json` 的 `archivedSessionIds` 来隐藏并冻结会话，聊天日志、投影缓存和工作区登记都还在。本插件组合 DSH 现有服务完成真正的删除，详见 [docs/analysis.md](docs/analysis.md)。
 
+## 效果图
+
+会话「...」菜单底部新增红色危险项 **「删除会话」**：
+
+![会话「...」菜单中的「删除会话」](docs/screenshot-menu.png)
+
+设置页「会话删除」提供批量删除与回收站管理：
+
 ![设置页「会话删除」批量删除界面](docs/screenshot.png)
 
 ## 特性
