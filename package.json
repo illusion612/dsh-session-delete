@@ -1,0 +1,57 @@
+{
+  "name": "dsh-session-delete",
+  "version": "1.0.0",
+  "description": "在 DeepSeek Harness 会话的「...」菜单中增加「删除会话」，支持回收站与彻底删除",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/illusion612/dsh-session-delete.git"
+  },
+  "homepage": "https://github.com/illusion612/dsh-session-delete#readme",
+  "bugs": {
+    "url": "https://github.com/illusion612/dsh-session-delete/issues"
+  },
+  "type": "module",
+  "main": "./dist/index.mjs",
+  "exports": {
+    ".": "./dist/index.mjs",
+    "./client": "./client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist/index.mjs",
+    "client.js",
+    "cordis.patch.yml"
+  ],
+  "keywords": [
+    "dsh-plugin",
+    "dsh",
+    "deepseek-harness",
+    "session",
+    "delete"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "dsh": {
+    "manifestVersion": 1,
+    "id": "dsh-session-delete",
+    "name": "会话删除",
+    "version": "1.0.0",
+    "permissions": "停止会话运行任务、清理工作区会话登记、将会话日志移入回收站或彻底删除",
+    "client": {
+      "platform": "web"
+    },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "build:plugin": "node scripts/bundle-plugin.mjs",
+    "test": "node --test test/*.test.mjs",
+    "install:plugin": "node scripts/install-plugin.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.2"
+  }
+}
